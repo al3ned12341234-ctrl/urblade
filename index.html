@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="بكج URBLADE للحلاقة والعناية الشخصية — عدتك الأساسية في شنطة واحدة.">
+<title>URBLADE — بكج الحلاقة الشخصي المتكامل</title>
+<style>
+:root{
+ --black:#080808;--panel:#101010;--panel2:#151515;--cream:#f5f1e8;
+ --gold:#cbb27e;--gold2:#e4d1a6;--muted:#aaa59b;--line:rgba(203,178,126,.22);
+ --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--black);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{width:min(var(--max),calc(100% - 48px));margin:auto}
+.announcement{height:32px;display:flex;align-items:center;justify-content:center;background:#cbb27e;color:#090909;font-size:11px;letter-spacing:.4px}
+header{height:76px;position:sticky;top:0;z-index:20;background:rgba(8,8,8,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.wordmark{direction:ltr;font-family:Arial,sans-serif;font-size:25px;font-weight:800;letter-spacing:5px;color:#f2eee6}
+.wordmark span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:30px;color:#c5c0b6;font-size:12px}
+.nav-links a:hover{color:var(--gold2)}
+.nav-cta{border:1px solid var(--gold);padding:9px 19px;color:var(--gold2);font-size:12px;transition:.2s}
+.nav-cta:hover{background:var(--gold);color:#080808}
+.hero{padding:56px 0 76px;min-height:660px;display:flex;align-items:center;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:58px;align-items:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3.5px;color:var(--gold);direction:ltr;text-align:right}
+h1{font-size:clamp(38px,5.2vw,66px);line-height:1.24;letter-spacing:-1.4px;margin:16px 0 18px;font-weight:800}
+h1 em{font-style:normal;color:var(--gold2)}
+.hero-copy>p{font-size:16px;color:#c5c0b7;max-width:470px;margin:0}
+.hero-actions{display:flex;gap:12px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 27px;background:var(--gold2);color:#111;font-weight:800;font-size:13px;transition:.2s;border:1px solid var(--gold2)}
+.btn:hover{background:#f0dfb9;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--cream);border-color:rgba(255,255,255,.25)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold2);background:transparent}
+.hero-note{font-size:11px;color:#827d74;margin-top:18px}
+.hero-visual{position:relative}
+.hero-visual:before{content:"";position:absolute;inset:8% -5% -5% 8%;border:1px solid rgba(203,178,126,.3);z-index:0}
+.hero-visual img{position:relative;z-index:1;width:100%;aspect-ratio:1.17/1;object-fit:cover;object-position:center;border:1px solid #34302a;filter:saturate(.82)}
+.hero-label{position:absolute;z-index:2;bottom:18px;left:18px;background:rgba(8,8,8,.86);border:1px solid var(--line);padding:10px 15px;font-size:10px;letter-spacing:2px;color:var(--gold2);direction:ltr}
+.benefits{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0d0d0c}
+.benefit-row{display:grid;grid-template-columns:repeat(4,1fr)}
+.benefit{padding:23px 18px;text-align:center;border-left:1px solid rgba(255,255,255,.08)}
+.benefit:last-child{border-left:0}
+.benefit b{display:block;color:var(--gold2);font-size:13px;font-weight:700}
+.benefit span{font-size:11px;color:#928d84}
+.section{padding:100px 0}
+.section-head{max-width:680px;margin:0 auto 52px;text-align:center}
+.section-head .kicker{text-align:center}
+h2{font-size:clamp(29px,4vw,45px);line-height:1.35;margin:10px 0 14px}
+.section-head p{font-size:14px;color:var(--muted);margin:0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story-photo{position:relative}
+.story-photo img{width:100%;aspect-ratio:1/1.04;object-fit:cover}
+.story-photo:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--line);z-index:-1}
+.story-copy .kicker{text-align:right}
+.story-copy h3{font-size:30px;line-height:1.45;margin:12px 0}
+.story-copy p{color:#bdb8ae;font-size:14px}
+.story-list{list-style:none;padding:0;margin:24px 0 30px;display:grid;gap:12px}
+.story-list li{font-size:13px;color:#e0dbd1;display:flex;gap:12px;align-items:center}
+.story-list li:before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:0 0 6px}
+.contents-section{background:#f0eee8;color:#111}
+.contents-section .kicker{color:#8c7448}
+.contents-section .section-head p{color:#68645c}
+.contents-layout{display:grid;grid-template-columns:1fr .85fr;gap:48px;align-items:center}
+.contents-image{background:#fff;padding:18px}
+.contents-image img{width:100%;mix-blend-mode:multiply}
+.contents-copy h3{font-size:28px;line-height:1.4;margin:0 0 15px}
+.contents-copy p{font-size:14px;color:#5d5951}
+.item-list{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:26px;border-top:1px solid #d6d1c6}
+.item-list span{padding:13px 0;border-bottom:1px solid #d6d1c6;font-size:12px;color:#25231f}
+.item-list span:before{content:"—";color:#9a8151;margin-left:9px}
+.gifts{padding:96px 0}
+.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gift-card{background:var(--panel);border:1px solid rgba(255,255,255,.08);padding:28px 25px;min-height:155px}
+.gift-card small{color:var(--gold);font:10px Arial,sans-serif;letter-spacing:2px}
+.gift-card h3{font-size:17px;margin:12px 0 6px}
+.gift-card p{font-size:12px;color:var(--muted);margin:0}
+.detail{background:#111}
+.detail-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.detail-grid img{width:100%;aspect-ratio:1.18/1;object-fit:cover}
+.detail-copy h2{text-align:right}
+.detail-copy p{font-size:14px;color:var(--muted)}
+.promise{display:flex;gap:24px;flex-wrap:wrap;margin-top:26px}
+.promise span{font-size:11px;color:var(--gold2);border-bottom:1px solid var(--line);padding-bottom:7px}
+.faq-section{padding:95px 0}
+.faq-wrap{max-width:800px;margin:auto}
+.faq-wrap .section-head{margin-bottom:34px}
+details{border-bottom:1px solid rgba(255,255,255,.14);padding:0}
+summary{list-style:none;cursor:pointer;padding:19px 0;font-size:14px;color:#eee9df;display:flex;justify-content:space-between;gap:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:20px Arial;color:var(--gold)}
+details[open] summary:after{content:"−"}
+details p{font-size:12px;color:var(--muted);margin:0;padding:0 0 20px;max-width:690px}
+.final-cta{padding:90px 0;background:#cbb27e;color:#111;text-align:center}
+.final-cta .kicker{color:#4c3e26;text-align:center}
+.final-cta h2{font-size:clamp(30px,4vw,46px);margin:10px 0}
+.final-cta p{font-size:13px;color:#433923;margin:0 0 25px}
+.final-cta .btn{background:#080808;border-color:#080808;color:#f5f1e8}
+footer{padding:28px 0;color:#77736c;font-size:10px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-brand{font:14px Arial,sans-serif;letter-spacing:3px;color:#d9d2c5;direction:ltr}
+.mobile-buy{display:none}
+@media(max-width:800px){
+ .container{width:min(100% - 34px,var(--max))}
+ .announcement{font-size:10px}
+ header{height:65px}
+ .wordmark{font-size:21px;letter-spacing:4px}
+ .nav-links{display:none}
+ .hero{padding:26px 0 54px;min-height:unset}
+ .hero-grid{grid-template-columns:1fr;gap:28px}
+ .hero-copy{order:1;text-align:center}
+ .hero-copy .kicker{text-align:center}
+ h1{font-size:40px;margin:12px 0}
+ .hero-copy>p{font-size:14px;margin:auto}
+ .hero-actions{justify-content:center;margin-top:22px}
+ .hero-note{margin-top:12px}
+ .hero-visual{order:2;margin:0 8px}
+ .hero-visual:before{inset:6% -7% -5% 7%}
+ .hero-visual img{aspect-ratio:1.08/1}
+ .benefit-row{grid-template-columns:1fr 1fr}
+ .benefit{padding:17px 8px;border-bottom:1px solid rgba(255,255,255,.08)}
+ .benefit:nth-child(2){border-left:0}
+ .benefit:nth-child(n+3){border-bottom:0}
+ .section{padding:68px 0}
+ .section-head{margin-bottom:34px}
+ .story,.contents-layout,.detail-grid{grid-template-columns:1fr;gap:35px}
+ .story-photo{margin:0 10px 12px}
+ .story-copy h3{font-size:25px}
+ .contents-layout{gap:25px}
+ .contents-copy{order:1}
+ .contents-image{order:2}
+ .gift-grid{grid-template-columns:1fr;gap:10px}
+ .gift-card{min-height:unset;padding:22px}
+ .detail-grid{gap:26px}
+ .detail-copy h2{text-align:center}
+ .promise{justify-content:center}
+ .faq-section{padding:70px 0}
+ .final-cta{padding:70px 0}
+ .footer-row{flex-direction:column;text-align:center}
+ .mobile-buy{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,8,8,.96);border-top:1px solid var(--line)}
+ .mobile-buy a{width:100%;min-height:46px}
+ body{padding-bottom:68px}
+}
+</style>
+</head>
+<body>
+<div class="announcement">شحن لجميع مناطق المملكة · ضمان سنتين على الماكينات</div>
+<header>
+ <div class="container nav">
+  <a class="wordmark" href="#" aria-label="URBLADE">URB<span>BLADE</span></a>
+  <nav class="nav-links"><a href="#why">لماذا URBLADE</a><a href="#contents">محتويات البكج</a><a href="#faq">الأسئلة الشائعة</a></nav>
+  <a class="nav-cta" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">اكتشف البكج</a>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <div class="kicker">ELEVATE YOUR GROOMING</div>
+   <h1>كل أدواتك.<br><em>في مكان واحد.</em></h1>
+   <p>بكج الحلاقة الشخصي المتكامل من URBLADE. عُدّتك الأساسية للحلاقة والعناية، مرتبة في شنطة واحدة وجاهزة معاك.</p>
+   <div class="hero-actions">
+    <a class="btn" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">اطلب البكج الآن</a>
+    <a class="btn btn-ghost" href="#contents">شوف المحتويات</a>
+   </div>
+   <div class="hero-note">ضمان سنتين على الماكينات · خيارات دفع متعددة</div>
+  </div>
+  <div class="hero-visual">
+   <img src="assets/flatlay.webp" alt="مجموعة أدوات الحلاقة الشخصية من URBLADE">
+   <div class="hero-label">THE COMPLETE GROOMING KIT</div>
+  </div>
+ </div>
+</section>
+
+<section class="benefits" id="why">
+ <div class="container benefit-row">
+  <div class="benefit"><b>عدتك الشخصية</b><span>أدواتك الخاصة معاك</span></div>
+  <div class="benefit"><b>مجموعة متكاملة</b><span>للحلاقة والتحديد والعناية</span></div>
+  <div class="benefit"><b>شنطة عملية</b><span>ترتيب وحمل أسهل</span></div>
+  <div class="benefit"><b>ضمان سنتين</b><span>على الماكينات وفق الشروط</span></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="container story">
+  <div class="story-photo"><img src="assets/personal-kit.webp" alt="شنطة URBLADE وأدوات الحلاقة"></div>
+  <div class="story-copy">
+   <div class="kicker">MADE FOR YOUR ROUTINE</div>
+   <h3>روتينك الشخصي،<br><span style="color:var(--gold2)">بترتيب أفضل.</span></h3>
+   <p>بدل ما تشتت أدواتك، اجمع أساسيات الحلاقة والعناية في مجموعة واحدة. خذها معاك وخلّي أدواتك الشخصية دايمًا قريبة منك.</p>
+   <ul class="story-list">
+    <li>ماكينات للحلاقة والتحديد والتنعيم</li>
+    <li>أمشاط وملحقات للتصفيف والعناية</li>
+    <li>شنطة مخصصة لحفظ العدة وتنظيمها</li>
+   </ul>
+   <a class="btn" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">اكتشف تفاصيل البكج</a>
+  </div>
+ </div>
+</section>
+
+<section class="section contents-section" id="contents">
+ <div class="container">
+  <div class="section-head">
+   <div class="kicker">WHAT'S INSIDE</div>
+   <h2>كل قطعة لها استخدام.</h2>
+   <p>نظرة واضحة على الأدوات والملحقات الموجودة داخل البكج.</p>
+  </div>
+  <div class="contents-layout">
+   <div class="contents-image"><img src="assets/contents.webp" alt="محتويات بكج URBLADE كاملة"></div>
+   <div class="contents-copy">
+    <h3>مجموعة متكاملة لاحتياجاتك اليومية</h3>
+    <p>تم اختيار محتويات البكج لتجمع أدوات الحلاقة والتحديد والتنعيم والتصفيف في مجموعة واحدة.</p>
+    <div class="item-list">
+     <span>ماكينة الحلاقة الرئيسية</span><span>ماكينة التحديد</span>
+     <span>ماكينة التنعيم</span><span>مقص الحلاقة</span>
+     <span>موس تركي وشفرة</span><span>أمشاط التصفيف</span>
+     <span>فرشاة تنظيف</span><span>شنطة حفظ العدة</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gifts">
+ <div class="container">
+  <div class="section-head">
+   <div class="kicker">EXTRAS INCLUDED</div>
+   <h2>تفاصيل صغيرة. فرق كبير.</h2>
+   <p>ملحقات وهدايا إضافية مرفقة مع الطلب كما هو موضح في صور المنتج.</p>
+  </div>
+  <div class="gift-grid">
+   <article class="gift-card"><small>01 / GIFT</small><h3>فرشاة الاستشوار</h3><p>للتصفيف وترتيب الشعر.</p></article>
+   <article class="gift-card"><small>02 / GIFT</small><h3>فرشاة تنظيف</h3><p>للمساعدة في تنظيف الأدوات والأماكن.</p></article>
+   <article class="gift-card"><small>03 / GIFT</small><h3>ملحقات عناية إضافية</h3><p>تفاصيل إضافية ضمن مجموعة البكج.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section detail">
+ <div class="container detail-grid">
+  <div><img src="assets/product-detail.webp" alt="تفاصيل أدوات العناية والحلاقة"></div>
+  <div class="detail-copy">
+   <div class="kicker">THE URBLADE DIFFERENCE</div>
+   <h2>اختيار عملي<br><span style="color:var(--gold2)">للعناية الشخصية.</span></h2>
+   <p>من الماكينات إلى الملحقات والشنطة، كل شيء يجتمع في بكج واحد يساعدك تحافظ على أدواتك مرتبة وجاهزة للاستخدام.</p>
+   <div class="promise"><span>ضمان سنتين على الماكينات</span><span>شحن لمناطق المملكة</span><span>خيارات دفع متعددة</span></div>
+   <div style="margin-top:30px"><a class="btn" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">شوف السعر واطلب</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="faq-section" id="faq">
+ <div class="container faq-wrap">
+  <div class="section-head"><div class="kicker">NEED TO KNOW</div><h2>الأسئلة الشائعة</h2><p>إجابات سريعة قبل ما تطلب.</p></div>
+  <details><summary>هل الماكينات عليها ضمان؟</summary><p>يتوفر ضمان لمدة سنتين على الماكينات وفق شروط وأحكام الضمان المعتمدة لدى المتجر.</p></details>
+  <details><summary>هل البكج للاستخدام الشخصي؟</summary><p>نعم، البكج مخصص لتجميع أدوات الحلاقة والعناية الشخصية في شنطة واحدة.</p></details>
+  <details><summary>إيش محتويات البكج؟</summary><p>تظهر الماكينات والملحقات والشنطة بالتفصيل في قسم المحتويات وصور صفحة المنتج.</p></details>
+  <details><summary>كم مدة التوصيل؟</summary><p>تظهر خيارات ومدة التوصيل المتاحة حسب عنوانك عند إتمام الطلب.</p></details>
+  <details><summary>ما طرق الدفع المتاحة؟</summary><p>تظهر طرق الدفع المتاحة لك في صفحة إتمام الطلب.</p></details>
+  <details><summary>كيف أطلب البكج؟</summary><p>اضغط على زر الطلب للانتقال إلى صفحة المنتج على متجر URBLADE، ثم أكمل خطوات الشراء.</p></details>
+ </div>
+</section>
+
+<section class="final-cta">
+ <div class="container">
+  <div class="kicker">URBLADE — ELEVATE YOUR GROOMING</div>
+  <h2>عدتك. أسلوبك. اختيارك.</h2>
+  <p>كل أدواتك الأساسية في شنطة واحدة.</p>
+  <a class="btn" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">اطلب بكج URBLADE</a>
+ </div>
+</section>
+</main>
+<footer><div class="container footer-row"><div class="footer-brand">URBLADE</div><div>© URBLADE — جميع الحقوق محفوظة</div><a href="https://urblade.com">urblade.com</a></div></footer>
+<div class="mobile-buy"><a class="btn" href="https://urblade.com/products/%D8%A8%D9%83%D8%AC-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84">اطلب البكج الآن</a></div>
+</body>
+</html>
